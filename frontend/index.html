@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Secure System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Amazon Secure System</h1>
+        <button id="logoutBtn" hidden>Logout</button>
+    </header>
+    <main>
+        <section class="auth-container">
+        <div class="panel">
+            <h2>Register</h2>
+            <form id="registerForm">
+                <input id="regName" type="text"
+                placeholder="Full Name" required>
+                <input id="regEmail" type="email"
+                placeholder="Email" required>
+                <input id="regPassword" type="password"
+                placeholder="Password" required>
+
+                <select id="regRole">
+                    <option value="customer">Customer</option>
+                    <option value="seller">Seller</option>
+                </select>
+
+                <button type="submit">Register</button>
+            </form>
+        </div>
+        <div class="panel">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input id="loginEmail" type="email"
+                placeholder="Email" required>
+                <input id="loginPassword" type="password"
+                placeholder="password" required>
+                 <button type="submit">Login</button>
+            </form>
+        </div>
+        </section>
+        <p id="message"></p>
+        <section id="accountSection" hidden>
+            <h2>Account Details</h2>
+            <p id="accountInfo"></p>
+        </section>
+
+        <section>
+            <h2>Available Products</h2>
+            <button id="loadProductsBtn">Load Products</button>
+            <div id="productsList" class="products-grid"></div>
+        </section>
+        <section id="sellerSection" hidden>
+            <h2>Add a Product</h2>
+
+            <form id="productForm">
+                <input id="productName" type="text"
+                placeholder="Product Name" required>
+
+                <textarea id="productDescription"
+                placeholder="Description"></textarea>
+
+                <input id="productPrice" type="number"
+                placeholder="Price" min="0" step="0.01" required>
+
+                <input id="productStock" type="number"
+                placeholder="Stock" min="0" required>
+
+                <button type="submit">Add Product</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <h3>Forgot Password?</h3>
+
+<form id="forgotPasswordForm">
+    <input
+        id="forgotEmail"
+        type="email"
+        placeholder="Enter your registered email"
+        required
+    >
+
+    <button type="submit">Send Reset Link</button>
+</form>
+
+    <script src="app.js"></script>
+</body>
+</html>
